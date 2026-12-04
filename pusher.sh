@@ -6,7 +6,7 @@ rndm_str() {
 
 CURRENT_DATE=$(date +%F)
 RANDOM_STRING=$(rndm_str)
-COMMIT_MESSAGE="change: $CURRENT_DATE $RANDOM_STRING"
+COMMIT_MESSAGE="change: $CURRENT_DATE $RANDOM_STRING (vps)"
 
 git add .
 git commit -m "$COMMIT_MESSAGE"
