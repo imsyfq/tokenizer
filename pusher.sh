@@ -6,9 +6,9 @@ rndm_str() {
 
 CURRENT_DATE=$(date +%F)
 RANDOM_STRING=$(rndm_str)
-COMMIT_MESSAGE="change: $CURRENT_DATE $RANDOM_STRING (vps)"
+COMMIT_MESSAGE="change: $CURRENT_DATE $RANDOM_STRING"
 
-git add .
+git add token
 git commit -m "$COMMIT_MESSAGE"
 git push
 
